@@ -167,7 +167,7 @@ There are two ways to use the **Device Log** feature:
 
 ![device log export confirmation](/hc/article_attachments/40736654921235)
 
-  2. By using the _**collectDeviceLog**_[**Remote Command**](https://support.optisigns.com/hc/en-us/articles/4408658251027-How-to-use-Remote-Command-Execution-Windows-Linux) from the OptiSigns portal. This will provide a download link that you can use to obtain the log:
+  2. By using the _**collectDeviceLog**_[**Remote Command**](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices) from the OptiSigns portal. This will provide a download link that you can use to obtain the log:
 
 
 

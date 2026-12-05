@@ -111,7 +111,7 @@ Screen tags can also be used by OptiSigns Remote Commands to send direct command
 ---  
 Remote Commands can only be used by **Pro Plus** subscribers or above.  
   
-For more information on how to send Remote Commands via tag, see our article on [**Remote Command Execution**](https://support.optisigns.com/hc/en-us/articles/4408658251027-How-to-use-Remote-Command-Execution-Windows-Linux).
+For more information on how to send Remote Commands via tag, see our article on [**Remote Command Execution**](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices).
 
 * * *
 
