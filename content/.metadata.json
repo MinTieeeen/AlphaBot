@@ -10,7 +10,7 @@
     "53216900345875": {
       "title": "What Access Does OptiSigns Have to My Account and Devices?",
       "url": "https://support.optisigns.com/hc/en-us/articles/53216900345875-What-Access-Does-OptiSigns-Have-to-My-Account-and-Devices",
-      "hash": "bc31d18f7e1d5c90f4ca9eb17f442b21e582e2a63990aae344dff50fc5578a10",
+      "hash": "2bead407b97ae3e8fbf0b7a7efd415976502396823998c9e8ce0bf8c61009e41",
       "filename": "content/what-access-does-optisigns-have-to-my-account-and-devices.md",
       "updated_at": "2026-11-25T17:17:42Z"
     },
@@ -59,7 +59,7 @@
     "52069065128723": {
       "title": "Connect Zoom Rooms to OptiSigns Digital Signage",
       "url": "https://support.optisigns.com/hc/en-us/articles/52069065128723-Connect-Zoom-Rooms-to-OptiSigns-Digital-Signage",
-      "hash": "92aea67ee134c0eff96273bf6e3bc7ac8bec02a9b6a328ef01b154c56d6101a4",
+      "hash": "80ade4dd6162db3975c5f064d77606634477d56dec7664e8a589f040b0bcf364",
       "filename": "content/connect-zoom-rooms-to-optisigns-digital-signage.md",
       "updated_at": "2026-11-25T17:03:35Z"
     },
@@ -101,7 +101,7 @@
     "48241081473043": {
       "title": "Operational Schedule Troubleshooting",
       "url": "https://support.optisigns.com/hc/en-us/articles/48241081473043-Operational-Schedule-Troubleshooting",
-      "hash": "5bc2625da406a86469827bfdb68daff4ad021733caea3c5b7bb573b0e9706b4d",
+      "hash": "c06b2c93208cc5aea9784da6b7a24ca835a2cc2a65061b2eae51fb17f4717e7c",
       "filename": "content/operational-schedule-troubleshooting.md",
       "updated_at": "2026-11-25T17:47:41Z"
     },
@@ -122,7 +122,7 @@
     "44890229616403": {
       "title": "Using an Enterprise Network (802.1x) with OptiSigns",
       "url": "https://support.optisigns.com/hc/en-us/articles/44890229616403-Using-an-Enterprise-Network-802-1x-with-OptiSigns",
-      "hash": "e7315ea1030725badcb0b4f9ff74dcca045c3e9990c7b0e200d785adbd6af094",
+      "hash": "c7e976606c173a43f138767ddb10597b41986da1933010b211b5a9108d8bf306",
       "filename": "content/using-an-enterprise-network-8021x-with-optisigns.md",
       "updated_at": "2026-11-25T17:03:53Z"
     },
@@ -150,28 +150,28 @@
     "40736654972563": {
       "title": "OptiSigns Pro/ProMax Player Troubleshooting Guide",
       "url": "https://support.optisigns.com/hc/en-us/articles/40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide",
-      "hash": "e8ec567cfc6e7caf604efe647a181914861d7895f7d484b204e818157b6d1ae0",
+      "hash": "2503b1517fb318a14b57cfb10fd07eb65535a5f5d1a7254d0e20b065267db25a",
       "filename": "content/optisigns-propromax-player-troubleshooting-guide.md",
       "updated_at": "2026-12-04T20:40:15Z"
     },
     "40671590645651": {
       "title": "How to Play Licensed Background Music on Digital Signs with OptiSound",
       "url": "https://support.optisigns.com/hc/en-us/articles/40671590645651-How-to-Play-Licensed-Background-Music-on-Digital-Signs-with-OptiSound",
-      "hash": "35f5fc0e5c11231dc8c1743df8ad0281b842dad274aa73bbe1da4db5677648ca",
+      "hash": "59bd5b07c2b9fa5a84e9254d94aba49e4c4280882adfce59116fc7bd5863032f",
       "filename": "content/how-to-play-licensed-background-music-on-digital-signs-with-optisound.md",
       "updated_at": "2026-12-09T16:45:02Z"
     },
     "40212027797523": {
       "title": "Disk Encryption",
       "url": "https://support.optisigns.com/hc/en-us/articles/40212027797523-Disk-Encryption",
-      "hash": "fc9b66f94619140cfd26def21546a84dbf99cba58479bc4c1daa3560d8dfe497",
+      "hash": "bafb2c31723db5d5c905697b7e026d275c95fecbbf7345ce111190aa38ef8490",
       "filename": "content/disk-encryption.md",
       "updated_at": "2026-11-25T17:17:46Z"
     },
     "40147900639891": {
       "title": "OptiStick Troubleshooting Guide",
       "url": "https://support.optisigns.com/hc/en-us/articles/40147900639891-OptiStick-Troubleshooting-Guide",
-      "hash": "fc5bded7b60531b21fadbf5d4d36d36703727bbbe8b8e19acbd7cf9c84645fb5",
+      "hash": "54fd3ffb0e4f4af3ab81734e5fef36ae0450002f9e7267e2c2ebe01b353674ea",
       "filename": "content/optistick-troubleshooting-guide.md",
       "updated_at": "2026-12-04T20:40:12Z"
     },
@@ -367,14 +367,14 @@
     "54095075680275": {
       "title": "OptiDev Add-on - Free Trial and Pricing",
       "url": "https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing",
-      "hash": "ca01dea9928bb905ed477f0a54e30c5c350720e51145a3a0f8ff8e1b185ae925",
+      "hash": "3244b9b084e6107ac337dd07fd8117bcc34b5322dffeed2fb01eabd97bd6fb68",
       "filename": "content/optidev-add-on---free-trial-and-pricing.md",
       "updated_at": "2026-12-07T21:27:07Z"
     },
     "55450681344915": {
       "title": "Connect SharePoint News to OptiSigns Digital Signage",
       "url": "https://support.optisigns.com/hc/en-us/articles/55450681344915-Connect-SharePoint-News-to-OptiSigns-Digital-Signage",
-      "hash": "8fd6f1a7673244a8d37dc5fb43afe656d59d81268c9bec26e8783fed6dedfc5d",
+      "hash": "4f9c9eb9d5b684da67e0e812e3994eeb525453abba5227855df74e246cba5f79",
       "filename": "content/connect-sharepoint-news-to-optisigns-digital-signage.md",
       "updated_at": "2026-11-25T17:10:32Z"
     },
@@ -388,7 +388,7 @@
     "55416185869331": {
       "title": "Broadcast: Send Scheduled Snapshots of Your Dashboards",
       "url": "https://support.optisigns.com/hc/en-us/articles/55416185869331-Broadcast-Send-Scheduled-Snapshots-of-Your-Dashboards",
-      "hash": "b59b24fe1dd55c3ff6ae5f04e29ad4f3e942be9197368ab8e87fcdea1e732b4d",
+      "hash": "3ff93263108e8e82e166782b26d4f697d02a5da70ca80062cb92ddf5169b7076",
       "filename": "content/broadcast-send-scheduled-snapshots-of-your-dashboards.md",
       "updated_at": "2026-11-25T17:03:09Z"
     },
@@ -402,7 +402,7 @@
     "55669121864979": {
       "title": "Using the Flight Schedule App",
       "url": "https://support.optisigns.com/hc/en-us/articles/55669121864979-Using-the-Flight-Schedule-App",
-      "hash": "1d5b5fbc39cb4b42261fb67fd80c7572ca1fc96969a2eaae94084804251fa8af",
+      "hash": "aa338a2457208891e35f35805845a322a8dfd60c22fcd33513c35ab159e092f1",
       "filename": "content/using-the-flight-schedule-app.md",
       "updated_at": "2026-11-25T17:12:27Z"
     },
@@ -423,14 +423,14 @@
     "55719322614803": {
       "title": "Inbound Webhook DataSources in Designer",
       "url": "https://support.optisigns.com/hc/en-us/articles/55719322614803-Inbound-Webhook-DataSources-in-Designer",
-      "hash": "e7fa76396ebb47bd532115a540b46960850b737ba2fffa962d8d99ea780c116f",
+      "hash": "986f4e70257d82af34d2d186133223bcbfaed0c7dc900657cb045103d48d5626",
       "filename": "content/inbound-webhook-datasources-in-designer.md",
       "updated_at": "2026-11-25T17:02:55Z"
     },
     "55906396437523": {
       "title": "How to Use the Weather Radar App",
       "url": "https://support.optisigns.com/hc/en-us/articles/55906396437523-How-to-Use-the-Weather-Radar-App",
-      "hash": "2f731a221eb54807a9ffc0fa164c5588ad5cab804d4760c6e3fcdce9a8a9e617",
+      "hash": "45a6c79743dc396170779e82e3f178e523d5fe0183b59245256a0c9b6a73c4f1",
       "filename": "content/how-to-use-the-weather-radar-app.md",
       "updated_at": "2026-11-25T17:15:38Z"
     },
@@ -519,5 +519,5 @@
       "updated_at": "2026-12-11T18:06:45Z"
     }
   },
-  "last_run": "2026-12-12T01:22:02.638422"
+  "last_run": "2026-12-12T23:56:10.729940"
 }
