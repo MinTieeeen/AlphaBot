@@ -89,7 +89,7 @@ Next to these is the **More** option, which will expand to encompass numerous ad
 ![View Device Info dialog showing network, memory and storage details](/hc/article_attachments/53510275339283)
 
   * **Remote Command History -** Displays the Remote Command history. This information can also be found on the **Activity** tab.
-  * **Execute Remote Commands** \- Lets you execute remote commands via a direct input command.
+  * **Execute Remote Commands** \- Lets you execute remote commands via a direct input command. Our support team needs to enable this for your account first. To request it, contact [support@optisigns.com](mailto:support@optisigns.com).
   * **Enable/Disable Auto Update** \- Lets you enable or disable the ability of this device to receive automatic updates from OptiSigns.
   * **Install APK -** Allows you to install an APK remotely.
 

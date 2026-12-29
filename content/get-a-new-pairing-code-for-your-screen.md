@@ -48,7 +48,7 @@ Keep the device turned on and connected to the internet. It goes back to its pai
 
 On the **Screens** page, click **Add Screen**. Type the code exactly as your screen shows it, then click **Pair**.
 
-![add screen window with a pairing code typed in and the pair button highlighted](/hc/article_attachments/59043694146195)
+![add screen window with a pairing code typed in and the pair button highlighted](/hc/article_attachments/59049901683603)
 
 For the full setup, see [Set Up, Add, or Unpair a Screen](https://support.optisigns.com/hc/en-us/articles/360016374813).
 

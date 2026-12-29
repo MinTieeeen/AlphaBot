@@ -24,7 +24,7 @@
     "53028011485715": {
       "title": "How to Display a Snowflake Dashboard with OptiSigns",
       "url": "https://support.optisigns.com/hc/en-us/articles/53028011485715-How-to-Display-a-Snowflake-Dashboard-with-OptiSigns",
-      "hash": "343497bdb39b1c5bfb71bba5fee2b6c04ee92b3a97fbcbc6110676c78dd9a89b",
+      "hash": "e911475a932789aea930b20f6c62a22549b7508a86ae4b45adccf26af64eaa9f",
       "filename": "content/how-to-display-a-snowflake-dashboard-with-optisigns.md",
       "updated_at": "2026-11-25T17:03:23Z"
     },
@@ -80,7 +80,7 @@
     "48751096814995": {
       "title": "How to Use the Google Ads Dashboard App",
       "url": "https://support.optisigns.com/hc/en-us/articles/48751096814995-How-to-Use-the-Google-Ads-Dashboard-App",
-      "hash": "e784d40bcd1f9051bd8f432703a0a346524ca0741a0a6260ad080184b8d26d42",
+      "hash": "7955781409f20dafde9da5fd899dfacf84b584900127061a057d664708a1e7d3",
       "filename": "content/how-to-use-the-google-ads-dashboard-app.md",
       "updated_at": "2026-11-25T17:03:41Z"
     },
@@ -94,14 +94,14 @@
     "48626115821459": {
       "title": "How to Use the YouTube Dashboard App",
       "url": "https://support.optisigns.com/hc/en-us/articles/48626115821459-How-to-Use-the-YouTube-Dashboard-App",
-      "hash": "ff9393872d8dafbc2ef05b4bac857e5f796ba50e7e74bbdab41ce9e8f8148d3d",
+      "hash": "6d8b2baf28f93248ebe78289bc7d9faaa45420531f77a9d73d4831c97c08e6ce",
       "filename": "content/how-to-use-the-youtube-dashboard-app.md",
       "updated_at": "2026-11-25T17:03:44Z"
     },
     "48241081473043": {
       "title": "Operational Schedule Troubleshooting",
       "url": "https://support.optisigns.com/hc/en-us/articles/48241081473043-Operational-Schedule-Troubleshooting",
-      "hash": "a41c9a8ca76ae6919e55e8591291414a6194f201dde64513fd1416964daac06b",
+      "hash": "ef90f00134bfe6d097f27ee91241dd060bd036c49972d4d7833cc75933b90643",
       "filename": "content/operational-schedule-troubleshooting.md",
       "updated_at": "2026-11-25T17:47:41Z"
     },
@@ -150,14 +150,14 @@
     "40736654972563": {
       "title": "OptiSigns Pro/ProMax Player Troubleshooting Guide",
       "url": "https://support.optisigns.com/hc/en-us/articles/40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide",
-      "hash": "8542199086a0edb2a1ef3c56fefd5175f17b952c5cb85cf30234a04b5494ea08",
+      "hash": "a98b46aceb1c338da4e55a23944db0fe3813e1d52d6f6ae5eef739eb7849029b",
       "filename": "content/optisigns-propromax-player-troubleshooting-guide.md",
-      "updated_at": "2026-12-04T20:40:15Z"
+      "updated_at": "2026-12-28T22:09:49Z"
     },
     "40671590645651": {
       "title": "How to Play Licensed Background Music on Digital Signs with OptiSound",
       "url": "https://support.optisigns.com/hc/en-us/articles/40671590645651-How-to-Play-Licensed-Background-Music-on-Digital-Signs-with-OptiSound",
-      "hash": "45712ccbb6d96e7f6e3b612bf2d282b39a28b6da7df5440de7652ddd52cdf3c9",
+      "hash": "ae67c6e6d23a93e99fbde7e01bba97666fc74c7733d3e04150c9f3fafb0eecdf",
       "filename": "content/how-to-play-licensed-background-music-on-digital-signs-with-optisound.md",
       "updated_at": "2026-12-15T16:13:56Z"
     },
@@ -353,9 +353,9 @@
     "53497007807251": {
       "title": "Device Management and Mass Provisioning",
       "url": "https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning",
-      "hash": "8f2cbd5d93a531d65e33560e537e24b42d9fb1489c70182acd932d19eb621faf",
+      "hash": "a2e5edee4a02db808cda913c3efa8667a81d9793b0fe0f649cc9483fdfba7b9c",
       "filename": "content/device-management-and-mass-provisioning.md",
-      "updated_at": "2026-11-25T17:47:47Z"
+      "updated_at": "2026-12-28T22:04:49Z"
     },
     "53952018650515": {
       "title": "How to Display Databricks Dashboards on OptiSigns",
@@ -444,14 +444,14 @@
     "56498391179667": {
       "title": "How to Use the Eventbrite Events App",
       "url": "https://support.optisigns.com/hc/en-us/articles/56498391179667-How-to-Use-the-Eventbrite-Events-App",
-      "hash": "edff2e2bec5464c1a933ad8c1707b61f8b746b7db64786472c5dbdccffcca932",
+      "hash": "28ce4d10d4987bc66e4e7aeb7a18566ff4fe3ace85e6357070e09956c85a7eaf",
       "filename": "content/how-to-use-the-eventbrite-events-app.md",
       "updated_at": "2026-11-25T17:02:45Z"
     },
     "56498363329683": {
       "title": "How to Use the Air Quality Index App",
       "url": "https://support.optisigns.com/hc/en-us/articles/56498363329683-How-to-Use-the-Air-Quality-Index-App",
-      "hash": "2f55eeb8cd256bcaaee81bb5a40b728163adf990295f89285167fa3ad1ffd4ad",
+      "hash": "bc3da2ddb334738357d1dcf06d182e5bf51513e9c8080c141d640f5b98c47ce5",
       "filename": "content/how-to-use-the-air-quality-index-app.md",
       "updated_at": "2026-11-25T17:15:29Z"
     },
@@ -500,7 +500,7 @@
     "58092679349907": {
       "title": "How to Use the 25Live App",
       "url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App",
-      "hash": "d594f9ae8bc36832b4720cd932dc1e76c8ec0b7b18a5faeaffb1fa539d00dfe0",
+      "hash": "b238b14b91b424135d82ffcab0ae01f437c5dddeb9431a859ee04e068154547e",
       "filename": "content/how-to-use-the-25live-app.md",
       "updated_at": "2026-12-09T18:21:27Z"
     },
@@ -514,30 +514,30 @@
     "58353855836307": {
       "title": "How to Use Trash to Restore Deleted Content",
       "url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content",
-      "hash": "c686d042bb7f4657a7c297d215d7fa20b50979203605d113402f3559404bfd18",
+      "hash": "abeb20bed6f06f7f6052d9c91f1a3cb87212e6f64966069c0a4a2da82e33feec",
       "filename": "content/how-to-use-trash-to-restore-deleted-content.md",
       "updated_at": "2026-12-11T18:06:45Z"
     },
     "59043718910611": {
       "title": "Mute a Screen or Change Its Volume",
       "url": "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume",
-      "hash": "b60dc3ee966262560880645abbfdbedf3e3ae0fc3858a031598c0aeaf3ad2fe3",
+      "hash": "680d200f416f21db4dbbbad9df62e9ba90d182beff9f71c7dc30666b58e10eef",
       "filename": "content/mute-a-screen-or-change-its-volume.md",
-      "updated_at": "2026-12-28T18:17:25Z"
+      "updated_at": "2026-12-28T20:16:12Z"
     },
     "59043702015891": {
       "title": "Get a New Pairing Code for Your Screen",
       "url": "https://support.optisigns.com/hc/en-us/articles/59043702015891-Get-a-New-Pairing-Code-for-Your-Screen",
-      "hash": "1eb467a3c49978ce99e523f360ccfdf55f5687a999621638903e5f069a713e45",
+      "hash": "8d26b224b9d4307db056ca6d95f2418acab59d0b1f1088e9dd5abcfdbfa2e6e0",
       "filename": "content/get-a-new-pairing-code-for-your-screen.md",
-      "updated_at": "2026-12-28T18:17:45Z"
+      "updated_at": "2026-12-28T20:24:28Z"
     },
     "59043693139603": {
       "title": "OptiSigns Plans and Pricing",
       "url": "https://support.optisigns.com/hc/en-us/articles/59043693139603-OptiSigns-Plans-and-Pricing",
-      "hash": "521a62ff5ab5bdd16c2eb6eb5674603e471b952e14797721577e5d7692da6566",
+      "hash": "f9d344ffadf823e11e3246833b54973e0f33372fdfc2bb3c5c3d9e56367bbf85",
       "filename": "content/optisigns-plans-and-pricing.md",
-      "updated_at": "2026-12-28T18:18:12Z"
+      "updated_at": "2026-12-28T20:08:12Z"
     },
     "59039625496211": {
       "title": "Forgot Your Password or Didn't Get the Reset Email",
@@ -547,5 +547,5 @@
       "updated_at": "2026-12-28T17:10:52Z"
     }
   },
-  "last_run": "2026-12-28T18:51:38.396619"
+  "last_run": "2026-12-29T16:23:18.120463"
 }
